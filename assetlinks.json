@@ -1,0 +1,8 @@
+[{
+      "relation": ["delegate_permission/common.handle_all_urls"],
+      "target": {
+        "namespace": "android_app",
+        "package_name": "io.github.epcboy4453_crypto.twa",
+        "sha256_cert_fingerprints": ["22:9F:1F:1D:93:52:B3:E5:1A:AE:57:BF:B1:9D:FD:CB:E8:DE:65:FF:95:77:0A:70:11:4F:29:F4:E0:82:57:51"]
+      }
+    }]
